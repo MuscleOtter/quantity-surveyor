@@ -50,7 +50,7 @@ python3 tests/test_missing_primary.py --package skills/quantity-surveyor --work 
 python3 tools/build_release.py --out dist
 ```
 
-Helpers use only the standard library; tests write synthetic state under the explicitly chosen work folders. Model behavior cannot be reproduced by deterministic scripts alone. A new behavioral evaluation needs fresh appropriately blind cases/testers, retained actual outputs, frozen criteria and independent grading.
+The memory and update helpers use only the standard library. Their tests write synthetic state under the explicitly chosen work folders. Model behavior cannot be reproduced by deterministic scripts alone. A new behavioral evaluation needs fresh appropriately blind cases/testers, retained actual outputs, frozen criteria and independent grading.
 
 ## Limits of the evidence
 
@@ -81,3 +81,7 @@ The [wording change record](../evaluation/vendor-neutral-wording/README.md) pres
 ## Drawing review clarification (2.1.2)
 
 Two fresh readers reviewed the same fictional partial pricing bulletin. Both reconciled the counts, grout and price, and flagged the outstanding pad instruction. The candidate used the standalone Markdown edition. See the [case, criteria and responses](../evaluation/revision-review/README.md).
+
+## Revision overlays and set viewer (2.2.0)
+
+The drawing tools have tests for displayed PDF coordinates, directional color classes, registration, coverage and paired export. See the [release checks and dated buyer query](../evaluation/overlay-workflow/README.md).

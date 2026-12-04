@@ -2,7 +2,7 @@
 
 > A portable, MIT-licensed AI agent skill for construction quantity take-off, estimating and commercial cost control, for new buildings, renovations, construction work packages and associated site works.
 
-Published by MuscleOtter. Current source: 2.1.2. Current release: 2.1.2. Skill identifier: quantity-surveyor. Canonical repository: MuscleOtter/quantity-surveyor. Claude, Codex and open-model hosts can use the same instructions; tools and accuracy depend on the host/model. Huge-drawing-set accuracy has not been measured. The historical synthetic rubric score is not an accuracy percentage or a version 2 benchmark. A user-reported Claude check records one native Claude Code activation and four correct published-case answers on 2.0.1; it does not validate later releases.
+Published by MuscleOtter. Current source: 2.2.0. Current release: 2.2.0. Skill identifier: quantity-surveyor. Canonical repository: MuscleOtter/quantity-surveyor. Claude, Codex and open-model hosts can use the same instructions; tools and accuracy depend on the host/model. Huge-drawing-set accuracy has not been measured. The historical synthetic rubric score is not an accuracy percentage or a version 2 benchmark. A user-reported Claude check records one native Claude Code activation and four correct published-case answers on 2.0.1; it does not validate later releases.
 
 ## Start
 
@@ -21,6 +21,7 @@ Published by MuscleOtter. Current source: 2.1.2. Current release: 2.1.2. Skill i
 
 - [Core skill](https://raw.githubusercontent.com/MuscleOtter/quantity-surveyor/main/skills/quantity-surveyor/SKILL.md): Routing to task-specific references.
 - [Complete instructions](https://raw.githubusercontent.com/MuscleOtter/quantity-surveyor/main/llms-full.txt): Generated skill, references, templates and license in one document.
+- [Red/blue drawing comparisons](https://raw.githubusercontent.com/MuscleOtter/quantity-surveyor/main/skills/quantity-surveyor/references/drawing-revisions.md): PNG, interactive HTML, printable PDF, issue history and runnable examples.
 - [Large drawing sets](https://raw.githubusercontent.com/MuscleOtter/quantity-surveyor/main/docs/DRAWING-SETS.md): Scope, failure modes and proposed validation plan.
 - [Research](https://raw.githubusercontent.com/MuscleOtter/quantity-surveyor/main/docs/RESEARCH.md): Pinned public reference projects, lessons and limitations.
 - [Evaluation](https://raw.githubusercontent.com/MuscleOtter/quantity-surveyor/main/docs/EVALUATION.md): Historical evidence and version 2 test boundaries.

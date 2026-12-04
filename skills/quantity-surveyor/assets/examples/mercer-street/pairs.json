@@ -1,0 +1,133 @@
+{
+  "title": "Mercer Street · drawing revisions B and C",
+  "earlier_label": "Rev B",
+  "later_label": "Rev C",
+  "coverage": [
+    "Fictional retail fit-out. These three matched drawing sheets are a subset of the 15-page issued register. Earlier and revised sheets are in the same PDF. Issue information and stamps also differ."
+  ],
+  "sheets": [
+    {
+      "id": "A-101",
+      "title": "Ground-floor plan",
+      "earlier": {
+        "file": "Drawing_Set_Clickable_Revision_Example.pdf",
+        "page": 10
+      },
+      "later": {
+        "file": "Drawing_Set_Clickable_Revision_Example.pdf",
+        "page": 3
+      },
+      "focus": [
+        0.33083,
+        0.70357,
+        0.41417,
+        0.77619
+      ],
+      "anchors": [
+        [
+          123.25,
+          208.25,
+          123.25,
+          208.25
+        ],
+        [
+          775.75,
+          635.75,
+          775.75,
+          635.75
+        ]
+      ],
+      "checks": [
+        [
+          337,
+          422,
+          337,
+          422
+        ]
+      ],
+      "note": "D01 remains one opening. Its printed clear width increases from 900 to 1,200 mm. The hinge side stays fixed."
+    },
+    {
+      "id": "A-201",
+      "title": "Reflected ceiling plan",
+      "earlier": {
+        "file": "Drawing_Set_Clickable_Revision_Example.pdf",
+        "page": 11
+      },
+      "later": {
+        "file": "Drawing_Set_Clickable_Revision_Example.pdf",
+        "page": 4
+      },
+      "focus": [
+        0.34667,
+        0.54643,
+        0.41583,
+        0.75357
+      ],
+      "anchors": [
+        [
+          112,
+          197,
+          112,
+          197
+        ],
+        [
+          787,
+          647,
+          787,
+          647
+        ]
+      ],
+      "checks": [
+        [
+          112,
+          647,
+          112,
+          647
+        ]
+      ],
+      "note": "LT-01 moves 300 mm east. The change concerns location. Confirm effects on feed and support locations."
+    },
+    {
+      "id": "A-601",
+      "title": "Storefront and entrance",
+      "earlier": {
+        "file": "Drawing_Set_Clickable_Revision_Example.pdf",
+        "page": 12
+      },
+      "later": {
+        "file": "Drawing_Set_Clickable_Revision_Example.pdf",
+        "page": 5
+      },
+      "focus": [
+        0.07833,
+        0.59881,
+        0.25583,
+        0.82381
+      ],
+      "anchors": [
+        [
+          95,
+          210,
+          95,
+          210
+        ],
+        [
+          806.6,
+          210,
+          806.6,
+          210
+        ]
+      ],
+      "checks": [
+        [
+          88,
+          381,
+          88,
+          381
+        ]
+      ],
+      "note": "The east jamb moves and the clear height stays 2,400 mm. Trace the elevation back to the plan opening before counting."
+    }
+  ]
+}

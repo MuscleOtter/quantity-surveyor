@@ -1,5 +1,10 @@
 # Changelog
 
+## 2.2.0 — 2026-12-04
+
+- Integrate revision history, sheet pairing and the drawing change register with a local red/blue PNG renderer, offline HTML viewer and printable PDF exporter.
+- Bundle the fictional Mercer Street comparison, clickable issue register, print checker and runnable manifest. Include source-linked manifests for two archival public drawing sets.
+
 ## 2.1.2 — 2026-12-04
 
 - Clarify how to follow renumbered items, revised types and carried-forward details when reviewing pricing bulletins. Verify clipped or hidden PDF text on the issued view.

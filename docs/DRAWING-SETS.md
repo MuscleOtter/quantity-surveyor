@@ -16,7 +16,7 @@ The skill supplies a method. Your app supplies document access, image viewing, O
 | Reusing stale findings after a revision | Invalidate affected records and linked quantities; preserve prior evidence and show deltas. |
 | Correct arithmetic on incomplete scope | Report completeness separately from calculation checks. |
 
-The [full workflow](../skills/quantity-surveyor/references/large-drawing-sets.md) includes two blank spreadsheet templates. No new parser, detector, remote service or database is installed.
+The [full workflow](../skills/quantity-surveyor/references/large-drawing-sets.md) includes two blank spreadsheet templates. For comparing issued sheets, the [red/blue overlay workflow](../skills/quantity-surveyor/references/drawing-revisions.md) provides local tools for a labeled PNG, a printable PDF and an offline multi-sheet viewer.
 
 ## What can it grade?
 

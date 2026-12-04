@@ -1,0 +1,352 @@
+{
+  "title": "Oregon standard drawing revisions",
+  "earlier_label": "2025 book",
+  "later_label": "2026 book",
+  "coverage": [
+    "All 22 exact-ID pairs from the two historical books are listed. RD710 split into RD710A and RD710B. Review both successors and the issue bulletin separately. Matched page coordinates are a starting position for visual review."
+  ],
+  "sheets": [
+    {
+      "id": "RD770",
+      "title": "Metal handrail",
+      "earlier": {
+        "file": "odot-2025.pdf",
+        "page": 19,
+        "url": "https://www.oregon.gov/odot/engineering/202501/rd700s_all.pdf#page=19"
+      },
+      "later": {
+        "file": "odot-2026.pdf",
+        "page": 20,
+        "url": "https://www.oregon.gov/odot/engineering/202601/rd700s_all.pdf#page=20"
+      },
+      "note": "The handrail leader changes from “Optional rail” to “Edge rail.” The railing stays aligned. Note 9 was added elsewhere on this sheet.",
+      "focus": [
+        0.52,
+        0.102,
+        0.815,
+        0.321
+      ]
+    },
+    {
+      "id": "RD720",
+      "title": "Curb line sidewalks",
+      "earlier": {
+        "file": "odot-2025.pdf",
+        "page": 10,
+        "url": "https://www.oregon.gov/odot/engineering/202501/rd700s_all.pdf#page=10"
+      },
+      "later": {
+        "file": "odot-2026.pdf",
+        "page": 11,
+        "url": "https://www.oregon.gov/odot/engineering/202601/rd700s_all.pdf#page=11"
+      },
+      "note": "The views were rearranged on the sheet. Broad bands of red and blue show that layout change. The revised sidewalk detail also adds three taper ratios around obstructions."
+    },
+    {
+      "id": "RD715",
+      "title": "Road approaches and driveways",
+      "earlier": {
+        "file": "odot-2025.pdf",
+        "page": 9,
+        "url": "https://www.oregon.gov/odot/engineering/202501/rd700s_all.pdf#page=9"
+      },
+      "later": {
+        "file": "odot-2026.pdf",
+        "page": 10,
+        "url": "https://www.oregon.gov/odot/engineering/202601/rd700s_all.pdf#page=10"
+      },
+      "note": "The driveway details remain aligned after a one-page shift. Changes visible on the full sheet are confined to the issue information at the bottom right.",
+      "focus": [
+        0.39,
+        0.07,
+        0.685,
+        0.59
+      ]
+    },
+    {
+      "id": "RD700",
+      "title": "Curbs",
+      "earlier": {
+        "file": "odot-2025.pdf",
+        "page": 1,
+        "url": "https://www.oregon.gov/odot/engineering/202501/rd700s_all.pdf#page=1"
+      },
+      "later": {
+        "file": "odot-2026.pdf",
+        "page": 1,
+        "url": "https://www.oregon.gov/odot/engineering/202601/rd700s_all.pdf#page=1"
+      },
+      "note": "Same printed sheet ID in both editions. The overlay includes revisions to plotted linework, text and the title block."
+    },
+    {
+      "id": "RD701",
+      "title": "Drainage curbs",
+      "earlier": {
+        "file": "odot-2025.pdf",
+        "page": 2,
+        "url": "https://www.oregon.gov/odot/engineering/202501/rd700s_all.pdf#page=2"
+      },
+      "later": {
+        "file": "odot-2026.pdf",
+        "page": 2,
+        "url": "https://www.oregon.gov/odot/engineering/202601/rd700s_all.pdf#page=2"
+      },
+      "note": "Same printed sheet ID in both editions. The overlay includes revisions to plotted linework, text and the title block."
+    },
+    {
+      "id": "RD702",
+      "title": "Bike lane curbs",
+      "earlier": {
+        "file": "odot-2025.pdf",
+        "page": 3,
+        "url": "https://www.oregon.gov/odot/engineering/202501/rd700s_all.pdf#page=3"
+      },
+      "later": {
+        "file": "odot-2026.pdf",
+        "page": 3,
+        "url": "https://www.oregon.gov/odot/engineering/202601/rd700s_all.pdf#page=3"
+      },
+      "note": "Same printed sheet ID in both editions. The overlay includes revisions to plotted linework, text and the title block."
+    },
+    {
+      "id": "RD705",
+      "title": "Islands and transitions",
+      "earlier": {
+        "file": "odot-2025.pdf",
+        "page": 4,
+        "url": "https://www.oregon.gov/odot/engineering/202501/rd700s_all.pdf#page=4"
+      },
+      "later": {
+        "file": "odot-2026.pdf",
+        "page": 4,
+        "url": "https://www.oregon.gov/odot/engineering/202601/rd700s_all.pdf#page=4"
+      },
+      "note": "Same printed sheet ID in both editions. The overlay includes revisions to plotted linework, text and the title block."
+    },
+    {
+      "id": "RD706",
+      "title": "Traffic separators and transitions",
+      "earlier": {
+        "file": "odot-2025.pdf",
+        "page": 5,
+        "url": "https://www.oregon.gov/odot/engineering/202501/rd700s_all.pdf#page=5"
+      },
+      "later": {
+        "file": "odot-2026.pdf",
+        "page": 5,
+        "url": "https://www.oregon.gov/odot/engineering/202601/rd700s_all.pdf#page=5"
+      },
+      "note": "Same printed sheet ID in both editions. The overlay includes revisions to plotted linework, text and the title block."
+    },
+    {
+      "id": "RD707",
+      "title": "Island nose treatments",
+      "earlier": {
+        "file": "odot-2025.pdf",
+        "page": 6,
+        "url": "https://www.oregon.gov/odot/engineering/202501/rd700s_all.pdf#page=6"
+      },
+      "later": {
+        "file": "odot-2026.pdf",
+        "page": 6,
+        "url": "https://www.oregon.gov/odot/engineering/202601/rd700s_all.pdf#page=6"
+      },
+      "note": "Same printed sheet ID in both editions. The overlay includes revisions to plotted linework, text and the title block."
+    },
+    {
+      "id": "RD711",
+      "title": "Raised channelized islands",
+      "earlier": {
+        "file": "odot-2025.pdf",
+        "page": 8,
+        "url": "https://www.oregon.gov/odot/engineering/202501/rd700s_all.pdf#page=8"
+      },
+      "later": {
+        "file": "odot-2026.pdf",
+        "page": 9,
+        "url": "https://www.oregon.gov/odot/engineering/202601/rd700s_all.pdf#page=9"
+      },
+      "note": "Same printed sheet ID in both editions. The overlay includes revisions to plotted linework, text and the title block."
+    },
+    {
+      "id": "RD721",
+      "title": "Separated sidewalks",
+      "earlier": {
+        "file": "odot-2025.pdf",
+        "page": 11,
+        "url": "https://www.oregon.gov/odot/engineering/202501/rd700s_all.pdf#page=11"
+      },
+      "later": {
+        "file": "odot-2026.pdf",
+        "page": 12,
+        "url": "https://www.oregon.gov/odot/engineering/202601/rd700s_all.pdf#page=12"
+      },
+      "note": "Same printed sheet ID in both editions. The overlay includes revisions to plotted linework, text and the title block."
+    },
+    {
+      "id": "RD722",
+      "title": "Sidewalk joints and transition panels",
+      "earlier": {
+        "file": "odot-2025.pdf",
+        "page": 12,
+        "url": "https://www.oregon.gov/odot/engineering/202501/rd700s_all.pdf#page=12"
+      },
+      "later": {
+        "file": "odot-2026.pdf",
+        "page": 13,
+        "url": "https://www.oregon.gov/odot/engineering/202601/rd700s_all.pdf#page=13"
+      },
+      "note": "Same printed sheet ID in both editions. The overlay includes revisions to plotted linework, text and the title block."
+    },
+    {
+      "id": "RD725",
+      "title": "Driveways, options A–C",
+      "earlier": {
+        "file": "odot-2025.pdf",
+        "page": 13,
+        "url": "https://www.oregon.gov/odot/engineering/202501/rd700s_all.pdf#page=13"
+      },
+      "later": {
+        "file": "odot-2026.pdf",
+        "page": 14,
+        "url": "https://www.oregon.gov/odot/engineering/202601/rd700s_all.pdf#page=14"
+      },
+      "note": "Same printed sheet ID in both editions. The overlay includes revisions to plotted linework, text and the title block."
+    },
+    {
+      "id": "RD730",
+      "title": "Driveways, options D–E",
+      "earlier": {
+        "file": "odot-2025.pdf",
+        "page": 14,
+        "url": "https://www.oregon.gov/odot/engineering/202501/rd700s_all.pdf#page=14"
+      },
+      "later": {
+        "file": "odot-2026.pdf",
+        "page": 15,
+        "url": "https://www.oregon.gov/odot/engineering/202601/rd700s_all.pdf#page=15"
+      },
+      "note": "Same printed sheet ID in both editions. The overlay includes revisions to plotted linework, text and the title block."
+    },
+    {
+      "id": "RD735",
+      "title": "Driveways, options F–G",
+      "earlier": {
+        "file": "odot-2025.pdf",
+        "page": 15,
+        "url": "https://www.oregon.gov/odot/engineering/202501/rd700s_all.pdf#page=15"
+      },
+      "later": {
+        "file": "odot-2026.pdf",
+        "page": 16,
+        "url": "https://www.oregon.gov/odot/engineering/202601/rd700s_all.pdf#page=16"
+      },
+      "note": "Same printed sheet ID in both editions. The overlay includes revisions to plotted linework, text and the title block."
+    },
+    {
+      "id": "RD740",
+      "title": "Driveways, options H–J",
+      "earlier": {
+        "file": "odot-2025.pdf",
+        "page": 16,
+        "url": "https://www.oregon.gov/odot/engineering/202501/rd700s_all.pdf#page=16"
+      },
+      "later": {
+        "file": "odot-2026.pdf",
+        "page": 17,
+        "url": "https://www.oregon.gov/odot/engineering/202601/rd700s_all.pdf#page=17"
+      },
+      "note": "Same printed sheet ID in both editions. The overlay includes revisions to plotted linework, text and the title block."
+    },
+    {
+      "id": "RD745",
+      "title": "Driveways, options K–L",
+      "earlier": {
+        "file": "odot-2025.pdf",
+        "page": 17,
+        "url": "https://www.oregon.gov/odot/engineering/202501/rd700s_all.pdf#page=17"
+      },
+      "later": {
+        "file": "odot-2026.pdf",
+        "page": 18,
+        "url": "https://www.oregon.gov/odot/engineering/202601/rd700s_all.pdf#page=18"
+      },
+      "note": "Same printed sheet ID in both editions. The overlay includes revisions to plotted linework, text and the title block."
+    },
+    {
+      "id": "RD750",
+      "title": "Driveways, options M–N",
+      "earlier": {
+        "file": "odot-2025.pdf",
+        "page": 18,
+        "url": "https://www.oregon.gov/odot/engineering/202501/rd700s_all.pdf#page=18"
+      },
+      "later": {
+        "file": "odot-2026.pdf",
+        "page": 19,
+        "url": "https://www.oregon.gov/odot/engineering/202601/rd700s_all.pdf#page=19"
+      },
+      "note": "Same printed sheet ID in both editions. The overlay includes revisions to plotted linework, text and the title block."
+    },
+    {
+      "id": "RD771",
+      "title": "Metal handrail details",
+      "earlier": {
+        "file": "odot-2025.pdf",
+        "page": 20,
+        "url": "https://www.oregon.gov/odot/engineering/202501/rd700s_all.pdf#page=20"
+      },
+      "later": {
+        "file": "odot-2026.pdf",
+        "page": 21,
+        "url": "https://www.oregon.gov/odot/engineering/202601/rd700s_all.pdf#page=21"
+      },
+      "note": "Same printed sheet ID in both editions. The overlay includes revisions to plotted linework, text and the title block."
+    },
+    {
+      "id": "RD780",
+      "title": "Aluminum pedestrian fence",
+      "earlier": {
+        "file": "odot-2025.pdf",
+        "page": 21,
+        "url": "https://www.oregon.gov/odot/engineering/202501/rd700s_all.pdf#page=21"
+      },
+      "later": {
+        "file": "odot-2026.pdf",
+        "page": 22,
+        "url": "https://www.oregon.gov/odot/engineering/202601/rd700s_all.pdf#page=22"
+      },
+      "note": "Same printed sheet ID in both editions. The overlay includes revisions to plotted linework, text and the title block."
+    },
+    {
+      "id": "RD781",
+      "title": "Fence unit details",
+      "earlier": {
+        "file": "odot-2025.pdf",
+        "page": 22,
+        "url": "https://www.oregon.gov/odot/engineering/202501/rd700s_all.pdf#page=22"
+      },
+      "later": {
+        "file": "odot-2026.pdf",
+        "page": 23,
+        "url": "https://www.oregon.gov/odot/engineering/202601/rd700s_all.pdf#page=23"
+      },
+      "note": "Same printed sheet ID in both editions. The overlay includes revisions to plotted linework, text and the title block."
+    },
+    {
+      "id": "RD782",
+      "title": "Fence component details",
+      "earlier": {
+        "file": "odot-2025.pdf",
+        "page": 23,
+        "url": "https://www.oregon.gov/odot/engineering/202501/rd700s_all.pdf#page=23"
+      },
+      "later": {
+        "file": "odot-2026.pdf",
+        "page": 24,
+        "url": "https://www.oregon.gov/odot/engineering/202601/rd700s_all.pdf#page=24"
+      },
+      "note": "Same printed sheet ID in both editions. The overlay includes revisions to plotted linework, text and the title block."
+    }
+  ]
+}

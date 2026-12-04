@@ -1,0 +1,16 @@
+{
+  "SKILL.md": "386c3ab62466c291b290ed4af867a4c5ffbd0997bc7238b3ad738a2f154ce134",
+  "assets/examples/mercer-street/Drawing_Overlay_Red_Blue.html": "0300735e35b71c21fed6f328169413bff8b25c34c32a122e55fcc60d7456120e",
+  "assets/examples/mercer-street/Drawing_Overlay_Red_Blue.pdf": "349f8510c52b766be52836366ce28594ac3e7f81706313f4fe01f6d7f6d7b54b",
+  "assets/examples/mercer-street/Drawing_Revision_Check.html": "142b47257231b4e7734a84d3ec0f1f45ab10ea954f9fb706444f86e2f0abda10",
+  "assets/examples/mercer-street/Drawing_Set_Clickable_Revision_Example.pdf": "505ae0b37c592471dd9ddc854073ceb3170a16b3dd0d6b9276ec6ce22525b270",
+  "assets/examples/mercer-street/NOTICE.txt": "d2af90c10df6a4f7c1e42103ea237f32abd046fa8f468a6c7d095163ba5af3a5",
+  "assets/examples/mercer-street/pairs.json": "9eae74881cad99a184801092e36200faf5e8ded98962b32ba87cef8152f995db",
+  "assets/examples/public-drawings/odot-rd700.json": "332682663f3d6784c24d9450b2b25aa0a45d3be753a90c76dc78571f5d793b18",
+  "assets/examples/public-drawings/tom-varn-park.json": "ee6de87369562c59641426da5016a001b914100a61043265265daa79931ab4a3",
+  "references/drawing-revisions.md": "30a2f74971a2f96e644b638efe9f244cd00f4e16d8f13436f7d3f49510aa5d89",
+  "scripts/drawing_overlay.py": "76f626bcf784fa2a772433c737a3a7c716407deeac71da5aee9af6dd7681f922",
+  "scripts/drawing_set_viewer.py": "c4339d0bb56c593191310c937c16ec5c40e01f4e4db29b863f7176c6aa3811b2",
+  "templates/drawing-change-register.csv": "0cce8aa0daff98279f4da716015eadc8f933792eb4d460d65c14611d49843669",
+  "version.json": "ec6397cac114e073c46f7b414c4829fe63b15f56c36c5c0ff7957d1acc6b0fd4"
+}

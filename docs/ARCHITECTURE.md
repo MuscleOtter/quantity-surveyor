@@ -24,7 +24,7 @@ The skill routes tasks to measurement/estimating, drawing-set review, commercial
 
 ## Release boundary
 
-A stable semantic version lives in `version.json` and SKILL metadata. A Git tag identifies the source; a GitHub release provides a single-folder install ZIP, the generated Markdown edition, standalone workbook and checksums. The ZIP excludes evaluation answers, development logs, documentation artwork and private state. The public repository carries documentation and synthetic evaluation evidence separately.
+A stable semantic version lives in `version.json` and SKILL metadata. A Git tag identifies the source; a GitHub release provides a single-folder install ZIP, the generated Markdown edition, standalone workbook, overlay examples and checksums. The ZIP excludes evaluation answers, development logs, documentation artwork and private state. The public repository carries documentation and synthetic evaluation evidence separately.
 
 ## Updates
 

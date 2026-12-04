@@ -1,6 +1,6 @@
 # Quantity Surveyor — complete chat edition
 
-Version 2.1.2. Original instructions under MIT. Attach this file and ask the model to apply it to your task. It contains the core instructions, all references and original text templates, with a separate link to the binary estimating workbook. Tools, optional helpers and persistent state depend on your chosen app; they are not enabled by this attachment.
+Version 2.2.0. Original instructions under MIT. Attach this file and ask the model to apply it to your task. It contains the core instructions, all references and original text templates, with links to the estimating workbook and worked overlay examples. Download the [versioned skill ZIP](https://github.com/MuscleOtter/quantity-surveyor/releases/download/v2.2.0/quantity-surveyor.zip) for executable overlay tools, local examples and optional helpers. Plain chat can review the supplied images and PDFs.
 
 <a id="part-SKILL-md"></a>
 
@@ -18,6 +18,7 @@ Select contractual/project requirements, local measurement practice and professi
 
 - Simple take-off from supplied dimensions or one self-contained drawing view; bills, cost plans, rate build-ups, package interfaces or whole-building scope: start with [measurement-and-estimating.md](#part-references-measurement-and-estimating-md).
 - Coordinated drawing sets, unresolved cross-sheet dependencies, revision comparison or a requested drawing-set inventory: add [large-drawing-sets.md](#part-references-large-drawing-sets-md) for document control and coverage. When the task also requires quantities, use measurement-and-estimating for the calculation rules. Do not load the large-set workflow merely because a simple take-off uses a drawing.
+- Red/blue overlays, before-and-after drawing comparisons, interactive viewers and as-of issue histories: follow [Drawing revisions and overlays](#part-references-drawing-revisions-md). It includes a local renderer, a multi-sheet viewer and worked examples.
 - Early-stage advice or “not enough information to price”: start with [measurement-and-estimating.md](#part-references-measurement-and-estimating-md) to establish the cost boundary and supported quantities/benchmarks. Deliver a supported subtotal if possible, an unpriced scope outline and prioritized missing inputs with next actions; if nothing can be priced, state that directly without inventing rates. Add [commercial-control.md](#part-references-commercial-control-md) only when procurement, decision or process advice is needed.
 - Tender comparison, forecast/change control, cash flow, risk, value engineering or process advice: [commercial-control.md](#part-references-commercial-control-md).
 - Maintenance, renewals, lifecycle costing and economic options: [lifecycle.md](#part-references-lifecycle-md).
@@ -38,13 +39,14 @@ Use the user's existing format when supplied. These blank templates are optional
 
 | Output | Template |
 |---|---|
+| Issued drawing changes and evidence by location | [drawing-change-register.csv](#part-templates-drawing-change-register-csv) |
 | Project scope, stage and pricing basis | [project-basis.md](#part-templates-project-basis-md) |
 | Quantities, rates, extensions and assumptions | [estimate.csv](#part-templates-estimate-csv) |
 | Budget, commitments, remaining work and final-cost variance | [forecast.csv](#part-templates-forecast-csv) |
 | Change basis, status, inclusion and net forecast effect | [changes.csv](#part-templates-changes-csv) |
 | Issued sheets, revisions, review coverage and open queries | [drawing-register.csv](#part-templates-drawing-register-csv) |
 | Quantity calculations with source/location evidence | [quantity-evidence.csv](#part-templates-quantity-evidence-csv) |
-| Substantive spreadsheet estimate with rate/code/revision checks | [estimating-template.xlsx](https://github.com/MuscleOtter/quantity-surveyor/releases/download/v2.1.2/estimating-template.xlsx); read [workbook-pattern.md](#part-references-workbook-pattern-md) |
+| Substantive spreadsheet estimate with rate/code/revision checks | [estimating-template.xlsx](https://github.com/MuscleOtter/quantity-surveyor/releases/download/v2.2.0/estimating-template.xlsx); read [workbook-pattern.md](#part-references-workbook-pattern-md) |
 
 ## Preserve these invariants
 
@@ -112,6 +114,62 @@ Distinguish design incompleteness, named risks, provisional sums, management res
 Compare baseline and option at equivalent installed scope: purchase, installation, redesign, testing, logistics, programme and consequential works. Net savings exclude nothing material; identify provisional consequences. Test mandatory requirements first. Then consider brand/design, durability, warranty, maintenance, operating cost and residual/disposal effects. Cost reductions dependent on approvals need named dependencies and decision owners; do not assert design equivalence without the relevant evidence. Use [lifecycle.md](#part-references-lifecycle-md) for whole-life comparisons.
 
 Diagnose process from a representative record, not a presumed enterprise workflow. Distinguish observed practice, stated policy and proposed practice. Propose the simplest remedy for the demonstrated failure with an owner, adoption effort and success measure. A small refresh may need a versioned schedule and query list. A complex building may justify interface reviews and a change/commitment reconciliation. Fix a missing budget/forecast distinction before demanding unverified finance-system integration. Recommendations should make a current decision easier and remain proportionate to consequence and uncertainty.
+
+
+---
+
+<a id="part-references-drawing-revisions-md"></a>
+
+# Compare drawing revisions in red and blue
+
+Produce the comparison the reader needs. A buyer may need a marked-up PDF with a change register. A site team may need to switch between the two sources, zoom into one detail or check which issue a print came from. For a single dimension, give the two visible values and their source locations.
+
+## Establish which issues and views belong together
+
+Keep the issued originals. Record earlier and later purposes, dates, file identifiers, printed sheet IDs, one-based PDF pages, views and revisions. Reconcile the transmittal to the actual title blocks. Match by purpose, area, sheet and view before considering page order. A partial bulletin can carry unlisted sheets forward. An unexplained omission in a full replacement needs a disposition. Record explicit withdrawals, reference-only sheets, renamings, and one-to-many or many-to-one successors. Put the unmatched items in the coverage note. Compare each applicable successor at its location.
+
+For an as-of question, distinguish when the document took effect from when the team received it. Follow each adjacent issue in order and then give the net movement. A detail introduced in B and reversed in C still mattered to a supplier who priced B. Keep old links and old findings tied to their issues. A printed ID or QR code identifies a sheet through its register. Read the register’s effective date, purpose and status (current, superseded, withdrawn or pending). A binder fingerprint identifies the exact released file. Approval, ordering and receipt require their own evidence.
+
+## Make and read the overlay
+
+Put **earlier-only ink in red**, **later-only ink in blue** and **shared ink in gray**, and label the direction with issue names. Pale gold in the supplied renderer marks earlier-page areas without corresponding later-page coverage. The output uses the earlier frame. The report records how much of the later sheet lies outside it. Inspect the full later original for those margins; a reverse-direction pass can show them with a newly labeled legend.
+
+Start with the whole sheet, then inspect the specific detail. The same PDF page can contain viewports at different scales or positions. Account for displayed crop, origin, rotation and scale. Use two separated, unchanged landmarks on the relevant geometry for a similarity transform and verify it on independently identified points off the fit line. Record fit/check points and residuals. An unchanged sheet border can align while the plan moves inside it. Use separate comparisons for independently shifted views. When the check fails or the scan is distorted, inspect the two originals side by side and identify the uncertain geometry. Page registration does not calibrate a drawing for take-off.
+
+A changed file fingerprint calls for reinspection. Re-saving a PDF can change its bytes while its visible work stays the same. An identical-looking sheet can still refer to a detail that changed elsewhere. Switch between the source views and the overlay. Look at dimensions, tags, schedule cells, notes, callouts, revision clouds, title blocks and unchanged control regions. Check visible ink on the original. Color-only changes can disappear in grayscale and a light pencil line can fall outside the chosen ink threshold. Scan noise, antialiasing, lineweight, a moved stamp or a relocated viewport can produce colored marks. Record red/blue bands as visual differences until the drawings support a change in the work. For documents that use color as a design code, inspect the original color layers separately. PDF annotations may also appear in the render.
+
+## Generate the files locally
+
+Use the [single-page renderer](https://github.com/MuscleOtter/quantity-surveyor/blob/v2.2.0/skills/quantity-surveyor/scripts/drawing_overlay.py) for a PNG and optional JSON evidence. Use the [set viewer](https://github.com/MuscleOtter/quantity-surveyor/blob/v2.2.0/skills/quantity-surveyor/scripts/drawing_set_viewer.py) for self-contained HTML and an optional printable PDF. Both use Python 3.10+, PyMuPDF 1.24.3+ and Pillow 10.1+. Install the two optional packages in your chosen Python environment:
+
+~~~sh
+python -m pip install "PyMuPDF>=1.24.3" "Pillow>=10.1"
+~~~
+
+Run from the extracted skill folder. Supply local PDFs and an existing output directory. The first example shows an unchecked page-position comparison of two equal-size pages. Set the page numbers to the actual matched sheets.
+
+~~~sh
+python scripts/drawing_overlay.py earlier.pdf later.pdf --old-page 2 --new-page 4 --out overlay.png --report overlay.json
+python scripts/drawing_set_viewer.py assets/examples/mercer-street/pairs.json --html review.html --pdf review.pdf
+~~~
+
+For a checked fit, add exactly two `--anchor ox oy nx ny` groups and one or more `--check ox oy nx ny` groups to the single-page command. Coordinates are points from the top left of each displayed page after native cropping and rotation (72 points per inch). Set `--max-error-pt` to a tolerance appropriate to the decision. A smaller `--dpi` produces smaller exports. For each specified focus region, the viewer also renders a high-resolution detail from the source PDF for print and screen. Adjust `--detail-dpi` when useful. Enlarging a scanned original cannot recover missing linework. The interactive viewer embeds the selected sheet images, so start with a manageable batch for large books. Each output embeds drawing content and must be shared with the same care as the source.
+
+For another job, copy the [worked pair manifest](https://github.com/MuscleOtter/quantity-surveyor/blob/v2.2.0/skills/quantity-surveyor/assets/examples/mercer-street/pairs.json). Each row gives a comparison ID, earlier and later local PDF files and one-based page numbers. File paths resolve from the manifest. Optional anchors and checks use the same four coordinates. An optional `focus` is a rectangle `[left, top, right, bottom]` in fractions of the earlier frame, top left to bottom right. Use `note` for the observed detail, and top-level `coverage` for unmatched or split sheets and any unreviewed scope. Store separate rows for successive issues or independently registered views with distinct comparison IDs. Where a host can only read attachments, give it the issuances and the ready-made overlay PDF or images, plus the Markdown skill.
+
+## Trace the change through the work
+
+Use the [drawing change register](#part-templates-drawing-change-register-csv) or the project’s existing schedule. For each material finding, identify the earlier and later source, sheet/page and grid, room, view or schedule row. State the old value, new value, units and reason for matching. Check the opposite issue at that location before calling something added or removed. A door can keep its location as its mark, type or hardware set changes. Red and blue either side of a line can be one moved object. Preserve the physical count and recompute dependent quantities by location. Trace notes through plans, schedules, details and specifications, including unchanged sheets. Keep supported price movements separate from unquoted consequences and unresolved decisions.
+
+Record the reviewed area, unreviewed extent, affected trade and next clarification beside the finding. An unchanged excerpt supports a statement only about that area. Link a reviewer correction to the earlier finding, source locator, confirming evidence, date and dependent records; use it to recheck affected quantities. Carry a drafting convention into later jobs only after checking that it holds there.
+
+## Examples to use with another AI
+
+- **Fictional shop fit-out.** Open the [annotated overlay PDF](https://github.com/MuscleOtter/quantity-surveyor/releases/download/v2.2.0/drawing-overlay-example.pdf) or [offline before/after viewer](https://github.com/MuscleOtter/quantity-surveyor/releases/download/v2.2.0/drawing-overlay-example.html). The entrance widens from 900 to 1,200 mm, a track moves 300 mm east, and the elevation still gives a clear height of 2,400 mm. Follow those changes in the [issued binder](https://github.com/MuscleOtter/quantity-surveyor/blob/v2.2.0/skills/quantity-surveyor/assets/examples/mercer-street/Drawing_Set_Clickable_Revision_Example.pdf). Keep it alongside its [offline stamp and fingerprint checker](https://github.com/MuscleOtter/quantity-surveyor/blob/v2.2.0/skills/quantity-surveyor/assets/examples/mercer-street/Drawing_Revision_Check.html). The checker contains the fictional issue register as of 1 December 2026. The same binder is the input for the runnable manifest above.
+- **Architectural addenda.** Four [Tom Varn Park sheet pairs](https://github.com/MuscleOtter/quantity-surveyor/blob/v2.2.0/skills/quantity-surveyor/assets/examples/public-drawings/tom-varn-park.json) exercise a paint note, lighting symbols, a translated floor plan with a sidewalk note, and a visually unchanged detail on a different PDF page. Place the two official PDFs beside the manifest as `addendum-1.pdf` and `addendum-2.pdf`. Follow the issued page for text beyond the excerpt. [Earlier addendum](https://www.cityofbrooksville.us/DocumentCenter/View/2497) · [Later addendum](https://www.cityofbrooksville.us/DocumentCenter/View/2517)
+- **Civil standard drawings.** The [ODOT RD700 manifest](https://github.com/MuscleOtter/quantity-surveyor/blob/v2.2.0/skills/quantity-surveyor/assets/examples/public-drawings/odot-rd700.json) pairs 22 printed sheet IDs across two historical books. RD770 changes a rail label, RD720 rearranges details and RD710 splits into two successors. Place the source books beside the manifest as `odot-2025.pdf` and `odot-2026.pdf`. Review the split outside the matched list. [Earlier book](https://www.oregon.gov/odot/engineering/202501/rd700s_all.pdf) · [Later book](https://www.oregon.gov/odot/engineering/202601/rd700s_all.pdf) · [Sheet split bulletin, p. 22](https://www.oregon.gov/odot/Engineering/202507/2024_STD_July_2025_Update.pdf#page=22)
+
+Two earlier addendum reviews illustrate why a colored mark needs a source check. At Normal Public Library, an opening changed from 214 to 213A and its hardware set changed. Keep the same physical opening in the count and check whether the alternate is in scope. At Camas Library, a revised demolition note dropped salvage wording while a base elevation retained a related instruction. Resolve the location and applicability before pricing a credit. [Normal, architect’s addendum §1.3.V](https://www.normalil.gov/DocumentCenter/View/23543#page=3) · [Camas, revised note](https://www.cityofcamas.us/sites/default/files/fileattachments/library/page/30628/fac23007_camas_library_interior_building_improvements_addendum_1_combined.pdf#page=2) · [Camas, base elevation](https://www.cityofcamas.us/sites/default/files/fileattachments/library/page/30628/fac23007_appendix_iii_plan_set.pdf#page=14)
 
 
 ---
@@ -540,7 +598,7 @@ If current, ahead, offline, rate-limited or malformed metadata, continue work; n
 
 # Auditable estimating workbook
 
-Use [the optional workbook](https://github.com/MuscleOtter/quantity-surveyor/releases/download/v2.1.2/estimating-template.xlsx) as an optional starting point for substantive estimates, not as a mandatory format. Copy it to the project deliverable location, retain the supplied company template when required, and remove unused sheets/columns. A small question can use one concise schedule. Use the spreadsheet authoring capability for edits and verify recalculation.
+Use [the optional workbook](https://github.com/MuscleOtter/quantity-surveyor/releases/download/v2.2.0/estimating-template.xlsx) as an optional starting point for substantive estimates, not as a mandatory format. Copy it to the project deliverable location, retain the supplied company template when required, and remove unused sheets/columns. A small question can use one concise schedule. Use the spreadsheet authoring capability for edits and verify recalculation.
 
 The template deliberately starts without quantities, rates or percentage allowances. Its formulas cover 100 reserved lines per detail sheet. Extend every formula, validation, summary and check range together when adding capacity; an out-of-range line must not disappear from totals. Titles/instructions identify the reserved capacity.
 
@@ -577,6 +635,17 @@ User-supplied dimensions: 10 m × 6 m. User-supplied installation rate: 50 curre
 
 ```csv
 change_id,description,source,amount,currency,delta_or_revised_total,approval_status,commitment_id,in_current_commitment,in_remaining_forecast,net_forecast_effect,owner,query
+```
+
+
+---
+
+<a id="part-templates-drawing-change-register-csv"></a>
+
+## drawing-change-register.csv
+
+```csv
+finding_id,issue_purpose,earlier_issue,earlier_sheet_page_view,later_issue,later_sheet_page_view,grid_room_or_instance,old_value,new_value,unit,identity_evidence,quantity_delta,price_basis_and_impact,linked_scope,coverage_or_open_question,review_status
 ```
 
 

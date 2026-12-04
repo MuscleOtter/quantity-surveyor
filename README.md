@@ -4,7 +4,7 @@
 
 **Quantity Surveyor is a free, MIT-licensed AI skill for construction quantity take-off, cost estimating and commercial cost control.** Measure quantities, build estimates, compare tenders, reconcile forecasts and changes, plan cash flow, and assess lifecycle options. Use it for new buildings, renovations, individual construction packages and associated site works.
 
-One open **Agent Skills** folder. The same instructions for Claude, Codex and skill-capable agents running open models. No required subscription, connector, API key, service or Python installation. Your chosen AI app may have its own requirements. Optional helpers use Python's standard library.
+One open **Agent Skills** folder. The same instructions for Claude, Codex and skill-capable agents running open models. No required subscription, connector, API key, service or Python installation. Your chosen AI app may have its own requirements. The optional PDF overlay tools use PyMuPDF and Pillow. The memory and update helpers use Python’s standard library.
 
 ## Start here — no terminal needed
 
@@ -19,7 +19,7 @@ Copy this into Codex:
 
 ```text
 Use skill-installer to install the Quantity Surveyor skill from
-https://github.com/MuscleOtter/quantity-surveyor/tree/v2.1.2/skills/quantity-surveyor
+https://github.com/MuscleOtter/quantity-surveyor/tree/v2.2.0/skills/quantity-surveyor
 If quantity-surveyor already exists, compare it and preserve a backup before
 proposing replacement. Keep private memory intact; do not overwrite it.
 Then tell me how to invoke the new skill.
@@ -50,13 +50,13 @@ The [feature guide](docs/FEATURES.md) explains inputs, operations, outputs and l
 
 These are workflows for your AI app to carry out. Drawing viewing, calculation, file export and current-source access depend on the host. Optional private memory and release checking are separate helpers, off by default.
 
-Version **2.1.2** uses the name **Quantity Surveyor** and folder **quantity-surveyor**. The repository is now **MuscleOtter/quantity-surveyor**. Earlier installed release checkers need a one-time manual update; see [update guidance](docs/UPDATES.md#repository-rename). [Migration help](docs/INSTALL.md#migrating-from-version-1).
+Version **2.2.0** uses the name **Quantity Surveyor** and folder **quantity-surveyor**. The repository is now **MuscleOtter/quantity-surveyor**. Earlier installed release checkers need a one-time manual update; see [update guidance](docs/UPDATES.md#repository-rename). [Migration help](docs/INSTALL.md#migrating-from-version-1).
 
 The package is designed to be portable. Automatic discovery, image reading, browsing, file creation and calculation tools depend on the app and model. It does not mean identical accuracy across models. Jurisdiction and project rules remain explicit; UK NRM is not imposed worldwide. [Compatibility details](docs/COMPATIBILITY.md).
 
 ## Documentation
 
-[Features](docs/FEATURES.md) · [Workbook guide](docs/ESTIMATING-WORKBOOK.md) · [Claude guidance](docs/USING-WITH-CLAUDE.md) · [FAQ](docs/FAQ.md) · [Large drawing sets and accuracy](docs/DRAWING-SETS.md) · [Research](docs/RESEARCH.md) · [AI documentation index](llms.txt) · [Installation](docs/INSTALL.md) · [First project and examples](docs/QUICKSTART.md) · [Troubleshooting](docs/TROUBLESHOOTING.md) · [Updates](docs/UPDATES.md) · [Architecture](docs/ARCHITECTURE.md) · [Astra distribution review](docs/DISTRIBUTION-REVIEW.md) · [Privacy](docs/PRIVACY.md) · [Standards and rights](skills/quantity-surveyor/references/standards.md) · [Evaluation](docs/EVALUATION.md) · [Publication checks](docs/PUBLICATION-V2.md) · [Contributing](CONTRIBUTING.md) · [Changelog](CHANGELOG.md)
+[Red/blue drawing overlays and viewer](skills/quantity-surveyor/references/drawing-revisions.md) · [Features](docs/FEATURES.md) · [Workbook guide](docs/ESTIMATING-WORKBOOK.md) · [Claude guidance](docs/USING-WITH-CLAUDE.md) · [FAQ](docs/FAQ.md) · [Large drawing sets and accuracy](docs/DRAWING-SETS.md) · [Research](docs/RESEARCH.md) · [AI documentation index](llms.txt) · [Installation](docs/INSTALL.md) · [First project and examples](docs/QUICKSTART.md) · [Troubleshooting](docs/TROUBLESHOOTING.md) · [Updates](docs/UPDATES.md) · [Architecture](docs/ARCHITECTURE.md) · [Astra distribution review](docs/DISTRIBUTION-REVIEW.md) · [Privacy](docs/PRIVACY.md) · [Standards and rights](skills/quantity-surveyor/references/standards.md) · [Evaluation](docs/EVALUATION.md) · [Publication checks](docs/PUBLICATION-V2.md) · [Contributing](CONTRIBUTING.md) · [Changelog](CHANGELOG.md)
 
 ## Quality and limits
 

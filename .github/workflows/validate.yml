@@ -15,6 +15,8 @@ jobs:
           python-version: ${{ matrix.python }}
       - run: python tools/validate.py
       - run: python -m unittest discover -s tests -p 'test_updates.py'
+      - run: python -m pip install "PyMuPDF>=1.24.3" "Pillow>=10.1"
+      - run: python -m unittest discover -s tests -p 'test_drawing*.py'
       - run: python tests/test_memory_helper.py --package skills/quantity-surveyor --work work/memory --output work/memory-results
       - run: python tests/test_missing_primary.py --package skills/quantity-surveyor --work work/recovery --output work/recovery-results
       - run: python tools/build_release.py --out dist

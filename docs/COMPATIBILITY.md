@@ -16,7 +16,7 @@ Claude and Codex support native skill workflows; OpenCode documents discovery of
 
 The original evaluation used Codex desktop local agents reading the references directly. A subsequent [user-reported Claude smoke check](../evaluation/claude-smoke-report.md) records one native Claude Code activation and four correct answers on published cases using 2.0.1. It does not establish performance on newer releases, every native route, claude.ai/Cowork, open models or real projects. Your host's instruction hierarchy and permissions still govern every task. Small models may need a narrower task, shorter reference selection and external calculation checks.
 
-The [feature guide](FEATURES.md) separates supplied inputs, instructed work and expected deliverables. Tables, scope checks and calculations do not require a particular provider. Automated PDF parsing, CAD interrogation, symbol detection and financial-system connections are not installed by this skill.
+The [feature guide](FEATURES.md) separates supplied inputs, instructed work and expected deliverables. Tables, scope checks and calculations do not require a particular provider. Optional local helpers render PDF overlays and offline HTML/PDF drawing reviews. CAD interrogation, automatic symbol recognition and financial-system integration require separate capabilities.
 
 [Claude-specific guidance](USING-WITH-CLAUDE.md) distinguishes documented structure from executed testing. The package description is 191 characters to stay within the stricter upload guidance checked for this release. The reported native activation and four-case run are limited smoke evidence; broader routing and current-release behavior need further testing.
 

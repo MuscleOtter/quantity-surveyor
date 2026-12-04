@@ -10,6 +10,11 @@ import zipfile
 ROOT = Path(__file__).resolve().parents[1]
 SKILL = ROOT / 'skills/quantity-surveyor'
 NAME = SKILL.name
+DOWNLOADS = {
+    'assets/templates/estimating-template.xlsx': 'estimating-template.xlsx',
+    'assets/examples/mercer-street/Drawing_Overlay_Red_Blue.pdf': 'drawing-overlay-example.pdf',
+    'assets/examples/mercer-street/Drawing_Overlay_Red_Blue.html': 'drawing-overlay-example.html',
+}
 
 
 def source_files():
@@ -36,14 +41,14 @@ def combined_markdown():
                 relative=linked.relative_to(SKILL).as_posix()
             except ValueError:
                 return match.group(0)
-            if relative=='assets/templates/estimating-template.xlsx':
-                return '['+label+'](https://github.com/MuscleOtter/quantity-surveyor/releases/download/v'+version+'/estimating-template.xlsx)'
+            if relative in DOWNLOADS:
+                return f'[{label}](https://github.com/MuscleOtter/quantity-surveyor/releases/download/v{version}/{DOWNLOADS[relative]})'
             return '['+label+'](https://github.com/MuscleOtter/quantity-surveyor/blob/v'+version+'/skills/'+NAME+'/'+relative+')'
         text=re.sub(r'\[([^\]]+)\]\(([^)]+)\)',target,text)
         if p.suffix=='.csv':
             text='## '+p.name+'\n\n```csv\n'+text+'```\n'
         return '<a id="'+anchors[p.resolve()]+'"></a>\n\n'+text.strip()+'\n'
-    header='# Quantity Surveyor — complete chat edition\n\nVersion '+version+'. Original instructions under MIT. Attach this file and ask the model to apply it to your task. It contains the core instructions, all references and original text templates, with a separate link to the binary estimating workbook. Tools, optional helpers and persistent state depend on your chosen app; they are not enabled by this attachment.\n\n'
+    header='# Quantity Surveyor — complete chat edition\n\nVersion '+version+'. Original instructions under MIT. Attach this file and ask the model to apply it to your task. It contains the core instructions, all references and original text templates, with links to the estimating workbook and worked overlay examples. Download the [versioned skill ZIP](https://github.com/MuscleOtter/quantity-surveyor/releases/download/v'+version+'/quantity-surveyor.zip) for executable overlay tools, local examples and optional helpers. Plain chat can review the supplied images and PDFs.\n\n'
     return header+'\n\n---\n\n'.join(render(p) for p in paths)+'\n\n## Original content license\n\n'+(SKILL/'LICENSE').read_text()
 
 
@@ -64,11 +69,14 @@ def build(out):
         alias=out/('universal-quantity-surveyor'+item.suffix)
         alias.write_bytes(item.read_bytes())
         legacy.append(alias)
-    workbook=out/'estimating-template.xlsx'
-    workbook.write_bytes((SKILL/'assets/templates/estimating-template.xlsx').read_bytes())
-    checksums=''.join(hashlib.sha256(p.read_bytes()).hexdigest()+'  '+p.name+'\n' for p in [archive,doc,*legacy,workbook])
+    downloads=[]
+    for source,filename in DOWNLOADS.items():
+        output=out/filename
+        output.write_bytes((SKILL/source).read_bytes())
+        downloads.append(output)
+    checksums=''.join(hashlib.sha256(p.read_bytes()).hexdigest()+'  '+p.name+'\n' for p in [archive,doc,*legacy,*downloads])
     (out/'SHA256SUMS.txt').write_text(checksums,encoding='utf-8')
-    print('Built install ZIP, complete Markdown edition, standalone workbook and SHA256SUMS.txt.')
+    print('Built install ZIP, complete Markdown edition, workbook, drawing examples and SHA256SUMS.txt.')
 
 
 if __name__=='__main__':

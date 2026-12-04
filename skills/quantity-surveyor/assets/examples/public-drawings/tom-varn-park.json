@@ -1,0 +1,116 @@
+{
+  "title": "Tom Varn Park renovation",
+  "earlier_label": "Addendum 1",
+  "later_label": "Addendum 2",
+  "coverage": [
+    "Four architectural pairs from the October 2024 addenda. Use Detail for the reviewed area. Material elsewhere on these full sheets needs its own review."
+  ],
+  "sheets": [
+    {
+      "id": "A0.20",
+      "title": "Exterior elevations",
+      "earlier": {
+        "file": "addendum-1.pdf",
+        "page": 7,
+        "url": "https://www.cityofbrooksville.us/DocumentCenter/View/2497#page=7"
+      },
+      "later": {
+        "file": "addendum-2.pdf",
+        "page": 8,
+        "url": "https://www.cityofbrooksville.us/DocumentCenter/View/2517#page=8"
+      },
+      "note": "The revised elevations add paint callouts for existing lap siding. The repeating roof and wall lines help you see the alignment.",
+      "focus": [
+        0.43981,
+        0.53356,
+        0.90278,
+        0.84491
+      ]
+    },
+    {
+      "id": "A1.21",
+      "title": "Reflected ceiling plan",
+      "earlier": {
+        "file": "addendum-1.pdf",
+        "page": 14,
+        "url": "https://www.cityofbrooksville.us/DocumentCenter/View/2497#page=14"
+      },
+      "later": {
+        "file": "addendum-2.pdf",
+        "page": 15,
+        "url": "https://www.cityofbrooksville.us/DocumentCenter/View/2517#page=15"
+      },
+      "note": "Two new LED fixture symbols appear in the smaller pavilion. The revised notes also reference paint instructions on A0.20.",
+      "focus": [
+        0.47454,
+        0.34144,
+        0.90278,
+        0.85069
+      ]
+    },
+    {
+      "id": "A1.01",
+      "title": "Dimensioned floor plan",
+      "earlier": {
+        "file": "addendum-1.pdf",
+        "page": 11,
+        "url": "https://www.cityofbrooksville.us/DocumentCenter/View/2497#page=11"
+      },
+      "later": {
+        "file": "addendum-2.pdf",
+        "page": 12,
+        "url": "https://www.cityofbrooksville.us/DocumentCenter/View/2517#page=12"
+      },
+      "note": "Fit the local plan using ELECTRICAL and PAVILION, checked at the women’s room label. The plan shifted on the sheet. Inspect the new sidewalk note on the full revised source. The transform describes the room group only.",
+      "focus": [
+        0.69486,
+        0.71181,
+        0.90898,
+        0.9456
+      ],
+      "anchors": [
+        [
+          1722.79,
+          1479.5,
+          1511.71,
+          1479.5
+        ],
+        [
+          1881.03,
+          1023.86,
+          1670.01,
+          1023.86
+        ]
+      ],
+      "checks": [
+        [
+          2030.32,
+          1314.26,
+          1819.24,
+          1314.26
+        ]
+      ]
+    },
+    {
+      "id": "A0.01",
+      "title": "Life safety plan",
+      "earlier": {
+        "file": "addendum-1.pdf",
+        "page": 3,
+        "url": "https://www.cityofbrooksville.us/DocumentCenter/View/2497#page=3"
+      },
+      "later": {
+        "file": "addendum-2.pdf",
+        "page": 4,
+        "url": "https://www.cityofbrooksville.us/DocumentCenter/View/2517#page=4"
+      },
+      "note": "Unchanged control. Shared linework is gray throughout this excerpt, even though the sheet moved from PDF page 3 to page 4.",
+      "focus": [
+        0.55941,
+        0.54977,
+        0.82562,
+        0.93171
+      ]
+    }
+  ]
+}

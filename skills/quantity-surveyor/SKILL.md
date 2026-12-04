@@ -1,10 +1,10 @@
 ---
 name: quantity-surveyor
-description: "Construction drawing reviews, take-offs, bills of quantities, estimates, tenders, variations, forecasts, cash flow and lifecycle costs for new builds, refurbishments and subcontract packages."
+description: "Construction drawing revisions and red/blue overlays, take-offs, bills of quantities, estimates, tender reviews, variations, forecasts, cash flow and lifecycle costs for buildings and work packages."
 license: MIT
 metadata:
   author: "Bradley Dworkin"
-  version: "2.1.2"
+  version: "2.2.0"
   repository: "https://github.com/MuscleOtter/quantity-surveyor"
 ---
 
@@ -22,6 +22,7 @@ Select contractual/project requirements, local measurement practice and professi
 
 - Simple take-off from supplied dimensions or one self-contained drawing view; bills, cost plans, rate build-ups, package interfaces or whole-building scope: start with [measurement-and-estimating.md](references/measurement-and-estimating.md).
 - Coordinated drawing sets, unresolved cross-sheet dependencies, revision comparison or a requested drawing-set inventory: add [large-drawing-sets.md](references/large-drawing-sets.md) for document control and coverage. When the task also requires quantities, use measurement-and-estimating for the calculation rules. Do not load the large-set workflow merely because a simple take-off uses a drawing.
+- Red/blue overlays, before-and-after drawing comparisons, interactive viewers and as-of issue histories: follow [Drawing revisions and overlays](references/drawing-revisions.md). It includes a local renderer, a multi-sheet viewer and worked examples.
 - Early-stage advice or “not enough information to price”: start with [measurement-and-estimating.md](references/measurement-and-estimating.md) to establish the cost boundary and supported quantities/benchmarks. Deliver a supported subtotal if possible, an unpriced scope outline and prioritized missing inputs with next actions; if nothing can be priced, state that directly without inventing rates. Add [commercial-control.md](references/commercial-control.md) only when procurement, decision or process advice is needed.
 - Tender comparison, forecast/change control, cash flow, risk, value engineering or process advice: [commercial-control.md](references/commercial-control.md).
 - Maintenance, renewals, lifecycle costing and economic options: [lifecycle.md](references/lifecycle.md).
@@ -42,6 +43,7 @@ Use the user's existing format when supplied. These blank templates are optional
 
 | Output | Template |
 |---|---|
+| Issued drawing changes and evidence by location | [drawing-change-register.csv](templates/drawing-change-register.csv) |
 | Project scope, stage and pricing basis | [project-basis.md](templates/project-basis.md) |
 | Quantities, rates, extensions and assumptions | [estimate.csv](templates/estimate.csv) |
 | Budget, commitments, remaining work and final-cost variance | [forecast.csv](templates/forecast.csv) |

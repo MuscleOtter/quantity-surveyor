@@ -38,13 +38,16 @@ def main():
     metadata_fields={'SKILL.md': 'version: "{}"', 'version.json': '"version": "{}"'}
     require(set(json.loads(revision_pins.read_text()))==set(metadata_fields)|{drawing_reference},
             'Expected release hashes for both metadata files and the drawing reference')
-    verify_manifest(SKILL,revision_pins)
+    overlay_baseline=EVAL/'overlay-workflow/released-2.1.2'
+    for name,expected in json.loads(revision_pins.read_text()).items():
+        prior=overlay_baseline/name if name in metadata_fields else SKILL/name
+        require(digest(prior)==expected,'Frozen 2.1.2 source changed: '+name)
 
     def previous_release_file(name):
         # This reference was byte-identical from v2.0.3 through v2.1.1.
         if name==drawing_reference:
             return refresh/'baseline-2.0.3'/name
-        return SKILL/name
+        return overlay_baseline/name if name in metadata_fields else SKILL/name
 
     def previous_release_text(name):
         text=previous_release_file(name).read_text()
@@ -136,6 +139,10 @@ def main():
     allowed=set(json.loads((EVAL/'candidate-round2-hashes.json').read_text()))-{'README.md'}
     allowed |= {'references/updates.md','scripts/check_updates.py','version.json','references/large-drawing-sets.md','templates/drawing-register.csv','templates/quantity-evidence.csv'}
     allowed |= set(json.loads((refresh/'added-files.json').read_text()))
+    overlay_manifest=EVAL/'overlay-workflow/package-hashes.json'
+    overlay_files=json.loads(overlay_manifest.read_text())
+    verify_manifest(SKILL,overlay_manifest)
+    allowed |= set(overlay_files)
     actual={p.relative_to(SKILL).as_posix() for p in SKILL.rglob('*') if p.is_file() and '__pycache__' not in p.parts}
     require(actual==allowed,'Unexpected or missing distributable files: '+str(actual^allowed))
     # Inspect the saved optional workbook as a distribution artifact, without
@@ -184,7 +191,10 @@ def main():
                 require(z.read('quantity-surveyor/'+p.relative_to(SKILL).as_posix())==p.read_bytes(),'ZIP bytes differ')
         require((out/'estimating-template.xlsx').read_bytes()==(SKILL/'assets/templates/estimating-template.xlsx').read_bytes(),'Standalone workbook differs')
         checksums=(out/'SHA256SUMS.txt').read_text().splitlines()
-        require(len(checksums)==5,'Missing release checksum entry')
+        expected_names={'quantity-surveyor.zip','quantity-surveyor.md','universal-quantity-surveyor.zip','universal-quantity-surveyor.md',*builder.DOWNLOADS.values()}
+        require({entry.split('  ',1)[1] for entry in checksums}==expected_names,'Release checksum files differ')
+        for source,filename in builder.DOWNLOADS.items():
+            require((out/filename).read_bytes()==(SKILL/source).read_bytes(),'Standalone download differs: '+filename)
         for entry in checksums:
             expected,name=entry.split('  ',1)
             require(digest(out/name)==expected,'Release checksum mismatch: '+name)

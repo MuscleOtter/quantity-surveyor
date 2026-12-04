@@ -21,7 +21,7 @@ Paste this into Codex:
 
 ```text
 Use skill-installer to install this skill:
-https://github.com/MuscleOtter/quantity-surveyor/tree/v2.1.2/skills/quantity-surveyor
+https://github.com/MuscleOtter/quantity-surveyor/tree/v2.2.0/skills/quantity-surveyor
 If quantity-surveyor already exists, compare it and preserve a backup before
 proposing replacement. Preserve private memory. Show me the installed location
 and how to select quantity-surveyor.
@@ -65,6 +65,10 @@ For a first drawing review, attach the two issued sets or excerpts, the transmit
 > Use the attached Quantity Surveyor skill to tell the buyer what changed. Cite the sheet and revision for each change, show the old and new quantities and the priced difference, and flag anything the buyer should clarify before ordering.
 
 The file includes all core guidance, references and text template content. The binary workbook is linked separately; [download it here](https://github.com/MuscleOtter/quantity-surveyor/releases/latest/download/estimating-template.xlsx) if needed. It needs enough context space; if your model cannot fit it, provide `SKILL.md` and only the task's needed references from the source folder. Chat attachment alone does not install an automatically invoked skill. Plain chat cannot run optional Python helpers without execution tools.
+
+## Drawing overlays and offline examples
+
+For a chat-only review, attach the two drawing issues and a PDF or screenshots showing the overlay. To generate new overlays locally, extract the ZIP into a writable folder. From the extracted skill directory, run the [dependency setup and worked example](../skills/quantity-surveyor/references/drawing-revisions.md#generate-the-files-locally). The fictional shop comparison in the ZIP opens directly in a browser or PDF reader.
 
 ## Optional estimating workbook
 

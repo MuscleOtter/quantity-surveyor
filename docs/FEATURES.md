@@ -122,6 +122,10 @@ Trade-specific prompts cover [partitions/ceilings](../skills/quantity-surveyor/r
 
 The templates are blank starting points. Your app can populate them, adapt your existing format or return pasteable tables. A formatted XLSX estimating template is supplied. Populating it, recalculating formulas and exporting other spreadsheets or documents depend on your app; verify the saved file before issue. Other schedules above are generated as needed from the task instructions.
 
+## Red/blue drawing overlays
+
+Compare a single pair or a list of issued sheets. The skill includes a worked retail binder, an annotated comparison, an offline viewer and example manifests for architectural and civil jobs. [Drawing comparison and commands](../skills/quantity-surveyor/references/drawing-revisions.md).
+
 ## Optional helpers
 
 **Private memory:** record scoped project lessons and corrections in a location you choose; retain provenance and a previous-copy recovery path. Verify that the chosen location survives and is accessible in a later session before promising persistence. Temporary writes are session-only. Memory is off by default and is not encrypted storage or a project database. [Privacy](PRIVACY.md).
