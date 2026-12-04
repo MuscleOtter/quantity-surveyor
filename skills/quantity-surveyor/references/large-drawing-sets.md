@@ -40,6 +40,10 @@ Check scope appropriate to the trade: openings and returns; wall/finish types an
 
 Compare applicable old/new sheets and their changed areas, plus linked schedules, notes and details. Revision clouds help navigation but do not prove that all changes are clouded. Check alignment and unchanged control points before trusting an overlay. A changed file/hash, revision, legend or source interpretation invalidates affected cached findings and dependent quantities, even if the page number is unchanged. Mark those records for re-review; retain the old evidence and show additions, removals and net change separately. Do not carry a prior review status forward silently.
 
+For a partial bulletin, use its transmittal to identify replacements, withdrawals and sheets carried forward. Trace a removed instruction to any applicable detail or specification before pricing a credit. Verify extracted wording on the visible issued view before using it to add or remove scope. PDF text can survive extraction even where the drawing clips or hides it.
+
+Match a changed mark to its physical location and the issuer’s cross-reference when available. Record old and new marks and types against that instance. Recalculate dependent quantities and prices by location even when the total count stays the same. Identify which change the documents support for pricing and what still needs confirmation for an order or an approved variation.
+
 Independently verify significant arithmetic, units, duplicate instance IDs, deductions and totals. Arithmetic agreement does not establish scope completeness. Reconcile confirmed and provisional subtotals without counting alternative interpretations twice. Keep unknown unmeasured scope visible rather than assigning it zero value.
 
 ## Deliver with a clear boundary

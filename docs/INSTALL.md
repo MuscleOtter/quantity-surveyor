@@ -21,7 +21,7 @@ Paste this into Codex:
 
 ```text
 Use skill-installer to install this skill:
-https://github.com/MuscleOtter/quantity-surveyor/tree/v2.1.1/skills/quantity-surveyor
+https://github.com/MuscleOtter/quantity-surveyor/tree/v2.1.2/skills/quantity-surveyor
 If quantity-surveyor already exists, compare it and preserve a backup before
 proposing replacement. Preserve private memory. Show me the installed location
 and how to select quantity-surveyor.
@@ -59,6 +59,10 @@ In Claude Code, invoke `/quantity-surveyor` directly after installation or test 
 1. [Download quantity-surveyor.md](https://github.com/MuscleOtter/quantity-surveyor/releases/latest/download/quantity-surveyor.md).
 2. Attach it to your chat, or open it in a text editor and paste it if attachments are unsupported.
 3. Say: “Read the attached quantity surveying instructions and apply them to this task. Tell me if any part is outside your capabilities.” Then provide the task and relevant project inputs.
+
+For a first drawing review, attach the two issued sets or excerpts, the transmittal and any rates you want used. A prompt you can send with them:
+
+> Use the attached Quantity Surveyor skill to tell the buyer what changed. Cite the sheet and revision for each change, show the old and new quantities and the priced difference, and flag anything the buyer should clarify before ordering.
 
 The file includes all core guidance, references and text template content. The binary workbook is linked separately; [download it here](https://github.com/MuscleOtter/quantity-surveyor/releases/latest/download/estimating-template.xlsx) if needed. It needs enough context space; if your model cannot fit it, provide `SKILL.md` and only the task's needed references from the source folder. Chat attachment alone does not install an automatically invoked skill. Plain chat cannot run optional Python helpers without execution tools.
 

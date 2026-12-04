@@ -1,6 +1,6 @@
 # Quantity Surveyor — complete chat edition
 
-Version 2.1.1. Original instructions under MIT. Attach this file and ask the model to apply it to your task. It contains the core instructions, all references and original text templates, with a separate link to the binary estimating workbook. Tools, optional helpers and persistent state depend on your chosen app; they are not enabled by this attachment.
+Version 2.1.2. Original instructions under MIT. Attach this file and ask the model to apply it to your task. It contains the core instructions, all references and original text templates, with a separate link to the binary estimating workbook. Tools, optional helpers and persistent state depend on your chosen app; they are not enabled by this attachment.
 
 <a id="part-SKILL-md"></a>
 
@@ -44,7 +44,7 @@ Use the user's existing format when supplied. These blank templates are optional
 | Change basis, status, inclusion and net forecast effect | [changes.csv](#part-templates-changes-csv) |
 | Issued sheets, revisions, review coverage and open queries | [drawing-register.csv](#part-templates-drawing-register-csv) |
 | Quantity calculations with source/location evidence | [quantity-evidence.csv](#part-templates-quantity-evidence-csv) |
-| Substantive spreadsheet estimate with rate/code/revision checks | [estimating-template.xlsx](https://github.com/MuscleOtter/quantity-surveyor/releases/download/v2.1.1/estimating-template.xlsx); read [workbook-pattern.md](#part-references-workbook-pattern-md) |
+| Substantive spreadsheet estimate with rate/code/revision checks | [estimating-template.xlsx](https://github.com/MuscleOtter/quantity-surveyor/releases/download/v2.1.2/estimating-template.xlsx); read [workbook-pattern.md](#part-references-workbook-pattern-md) |
 
 ## Preserve these invariants
 
@@ -246,6 +246,10 @@ Check scope appropriate to the trade: openings and returns; wall/finish types an
 ## Revisions and reconciliation
 
 Compare applicable old/new sheets and their changed areas, plus linked schedules, notes and details. Revision clouds help navigation but do not prove that all changes are clouded. Check alignment and unchanged control points before trusting an overlay. A changed file/hash, revision, legend or source interpretation invalidates affected cached findings and dependent quantities, even if the page number is unchanged. Mark those records for re-review; retain the old evidence and show additions, removals and net change separately. Do not carry a prior review status forward silently.
+
+For a partial bulletin, use its transmittal to identify replacements, withdrawals and sheets carried forward. Trace a removed instruction to any applicable detail or specification before pricing a credit. Verify extracted wording on the visible issued view before using it to add or remove scope. PDF text can survive extraction even where the drawing clips or hides it.
+
+Match a changed mark to its physical location and the issuer’s cross-reference when available. Record old and new marks and types against that instance. Recalculate dependent quantities and prices by location even when the total count stays the same. Identify which change the documents support for pricing and what still needs confirmation for an order or an approved variation.
 
 Independently verify significant arithmetic, units, duplicate instance IDs, deductions and totals. Arithmetic agreement does not establish scope completeness. Reconcile confirmed and provisional subtotals without counting alternative interpretations twice. Keep unknown unmeasured scope visible rather than assigning it zero value.
 
@@ -536,7 +540,7 @@ If current, ahead, offline, rate-limited or malformed metadata, continue work; n
 
 # Auditable estimating workbook
 
-Use [the optional workbook](https://github.com/MuscleOtter/quantity-surveyor/releases/download/v2.1.1/estimating-template.xlsx) as an optional starting point for substantive estimates, not as a mandatory format. Copy it to the project deliverable location, retain the supplied company template when required, and remove unused sheets/columns. A small question can use one concise schedule. Use the spreadsheet authoring capability for edits and verify recalculation.
+Use [the optional workbook](https://github.com/MuscleOtter/quantity-surveyor/releases/download/v2.1.2/estimating-template.xlsx) as an optional starting point for substantive estimates, not as a mandatory format. Copy it to the project deliverable location, retain the supplied company template when required, and remove unused sheets/columns. A small question can use one concise schedule. Use the spreadsheet authoring capability for edits and verify recalculation.
 
 The template deliberately starts without quantities, rates or percentage allowances. Its formulas cover 100 reserved lines per detail sheet. Extend every formula, validation, summary and check range together when adding capacity; an out-of-range line must not disappear from totals. Titles/instructions identify the reserved capacity.
 

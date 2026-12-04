@@ -1,5 +1,10 @@
 # Changelog
 
+## 2.1.2 — 2026-12-04
+
+- Clarify how to follow renumbered items, revised types and carried-forward details when reviewing pricing bulletins. Verify clipped or hidden PDF text on the issued view.
+- Record a text-only buyer query exercised with the prior skill folder and the new single-file chat edition. Both readers met the recorded criteria.
+
 ## 2.1.1 — 2026-10-01
 
 - Use vendor-neutral company cost-code wording in the skill, trade guidance and public guides. Preserve coding evidence and private-configuration requirements.

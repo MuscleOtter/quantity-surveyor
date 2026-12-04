@@ -1,0 +1,7 @@
+# Drawing review clarification in 2.1.2
+
+An earlier take-off on a public drawing set found a location-by-location footing classification error. Correcting it changed the gross concrete volume while the footing and anchor counts reconciled in both versions. Another trial found clipped text that remained in PDF extraction. Later revision research used the QS workflow to inform a separate prototype. Its examples showed how a renumbered opening could change hardware without changing the count, and how a deleted note could leave related scope on a carried-forward detail.
+
+The [fictional pricing bulletin](case.md) and [expected observations](criteria.md) were recorded before the comparison. Two separate fresh Codex readers received the same case. One used the 2.1.1 skill folder and the other used the generated 2.1.2 single-file chat edition. Neither received the criteria or the other answer. The [earlier answer](response-2.1.1.md) and [release answer](response-2.1.2.md) both accounted for C4, the unchanged counts, +0.35 m³ and +70 in grout, the outstanding pad instruction and the tender status.
+
+The release makes these checks explicit and demonstrates the Markdown handoff on one text-only case. Both readers met the criteria. The case supplies its own excerpts and does not measure drawing perception or establish an accuracy improvement. The case, criteria and reader responses stay in the source repository.

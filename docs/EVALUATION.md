@@ -77,3 +77,7 @@ The [new evidence record](../evaluation/trade-workbook-refresh/README.md) preser
 ## Vendor-neutral wording (2.1.1)
 
 The [wording change record](../evaluation/vendor-neutral-wording/README.md) preserves the affected 2.1.0 files and exact substitutions. Current instructions and guides use company cost-code terminology without naming a product. Calculation rules, helpers and the workbook are unchanged. The existing evaluation remains historical evidence; this patch adds no behavioral score.
+
+## Drawing review clarification (2.1.2)
+
+Two fresh readers reviewed the same fictional partial pricing bulletin. Both reconciled the counts, grout and price, and flagged the outstanding pad instruction. The candidate used the standalone Markdown edition. See the [case, criteria and responses](../evaluation/revision-review/README.md).

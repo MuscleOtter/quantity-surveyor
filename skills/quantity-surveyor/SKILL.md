@@ -4,7 +4,7 @@ description: "Construction drawing reviews, take-offs, bills of quantities, esti
 license: MIT
 metadata:
   author: "Bradley Dworkin"
-  version: "2.1.1"
+  version: "2.1.2"
   repository: "https://github.com/MuscleOtter/quantity-surveyor"
 ---
 

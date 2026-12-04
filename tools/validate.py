@@ -33,6 +33,28 @@ def verify_manifest(base,manifest):
 
 def main():
     refresh=EVAL/'trade-workbook-refresh'
+    revision_pins=EVAL/'revision-review/candidate-hashes.json'
+    drawing_reference='references/large-drawing-sets.md'
+    metadata_fields={'SKILL.md': 'version: "{}"', 'version.json': '"version": "{}"'}
+    require(set(json.loads(revision_pins.read_text()))==set(metadata_fields)|{drawing_reference},
+            'Expected release hashes for both metadata files and the drawing reference')
+    verify_manifest(SKILL,revision_pins)
+
+    def previous_release_file(name):
+        # This reference was byte-identical from v2.0.3 through v2.1.1.
+        if name==drawing_reference:
+            return refresh/'baseline-2.0.3'/name
+        return SKILL/name
+
+    def previous_release_text(name):
+        text=previous_release_file(name).read_text()
+        if name in metadata_fields:
+            field=metadata_fields[name]
+            current=field.format('2.1.2')
+            require(text.count(current)==1,'Missing or ambiguous release version: '+name)
+            return text.replace(current,field.format('2.1.1'))
+        return text
+
     refresh_changes=json.loads((refresh/'changes.json').read_text())
     verify_manifest(refresh/'baseline-2.0.3', refresh/'baseline-hashes.json')
     initial=json.loads((refresh/'frozen.json').read_text())
@@ -52,10 +74,10 @@ def main():
             text=text.replace(before,after)
         return text
     for name,expected in json.loads((refresh/'candidate-hashes.json').read_text()).items():
-        source=wording/'released-2.1.0'/name if name in wording_changes else SKILL/name
+        source=wording/'released-2.1.0'/name if name in wording_changes else previous_release_file(name)
         require(digest(source)==expected,'Transfer candidate source changed: '+name)
         if name in wording_changes:
-            require((SKILL/name).read_text()==apply_wording(name,source.read_text()),'Unexpected wording delta: '+name)
+            require(previous_release_text(name)==apply_wording(name,source.read_text()),'Unexpected wording delta: '+name)
     def apply_refresh(name, text):
         for before,after in refresh_changes.get(name, []):
             require(text == before, 'Unexpected pre-refresh instruction base: '+name)
@@ -106,7 +128,7 @@ def main():
                 require(renamed.count(before)==1,'Routing source text missing or ambiguous: '+name)
                 renamed=renamed.replace(before,after)
             renamed=apply_refresh(name.removeprefix('skills/quantity-surveyor/'), renamed)
-            require((ROOT/name).read_text()==renamed,'Unexpected release/editorial/routing/refresh delta: '+name)
+            require(previous_release_text(name.removeprefix('skills/quantity-surveyor/'))==renamed,'Unexpected release/editorial/routing/refresh delta: '+name)
     verify_manifest(EVAL/'v2-drawing-workflow',EVAL/'v2-drawing-workflow/response-hashes.json')
     for name in json.loads((EVAL/'candidate-round2-hashes.json').read_text()):
         if name not in ('SKILL.md','README.md'):
